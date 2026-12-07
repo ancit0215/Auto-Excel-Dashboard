@@ -1,0 +1,6 @@
+{
+  "name": "SheetForge — Auto Excel Dashboard",
+  "description": "Convert raw Excel and CSV spreadsheets into native multi-sheet Excel dashboards with interactive OOXML charts, KPI cards, pivot summaries, and conditional formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
